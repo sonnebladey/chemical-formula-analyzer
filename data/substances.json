@@ -1,0 +1,2054 @@
+[
+    {
+        "formula": "H2",
+        "name": "Hydrogen",
+        "type": "simple substance",
+        "description": "A diatomic simple substance of hydrogen. It is the lightest element and a very important industrial gas.",
+        "safety": "Highly flammable gas. Forms explosive mixtures with air.",
+        "properties": {
+            "state": "gas",
+            "appearance": "colorless, odorless gas",
+            "class": "nonmetal"
+        },
+        "oxidation_states": {
+            "H": "0"
+        },
+        "reacts_with": [
+            "oxygen",
+            "halogens",
+            "some metal oxides"
+        ],
+        "typical_reactions": [
+            "2H2 + O2 -> 2H2O",
+            "H2 + Cl2 -> 2HCl",
+            "CuO + H2 -> Cu + H2O"
+        ]
+    },
+    {
+        "formula": "N2",
+        "name": "Nitrogen",
+        "type": "simple substance",
+        "description": "A diatomic simple substance of nitrogen. It is the main component of Earth's atmosphere.",
+        "safety": "Generally low hazard, but in confined spaces it can displace oxygen and cause suffocation.",
+        "properties": {
+            "state": "gas",
+            "appearance": "colorless, odorless gas",
+            "class": "nonmetal"
+        },
+        "oxidation_states": {
+            "N": "0"
+        },
+        "reacts_with": [
+            "hydrogen under special conditions",
+            "oxygen at high temperature",
+            "active metals"
+        ],
+        "typical_reactions": [
+            "N2 + 3H2 -> 2NH3",
+            "N2 + O2 -> 2NO",
+            "3Mg + N2 -> Mg3N2"
+        ]
+    },
+    {
+        "formula": "O2",
+        "name": "Oxygen",
+        "type": "simple substance",
+        "description": "A diatomic simple substance of oxygen. It is essential for respiration and supports combustion.",
+        "safety": "Not flammable itself, but strongly supports burning.",
+        "properties": {
+            "state": "gas",
+            "appearance": "colorless, odorless gas",
+            "class": "nonmetal"
+        },
+        "oxidation_states": {
+            "O": "0"
+        },
+        "reacts_with": [
+            "metals",
+            "nonmetals",
+            "hydrogen"
+        ],
+        "typical_reactions": [
+            "2H2 + O2 -> 2H2O",
+            "C + O2 -> CO2",
+            "4Fe + 3O2 -> 2Fe2O3"
+        ]
+    },
+    {
+        "formula": "F2",
+        "name": "Fluorine",
+        "type": "simple substance",
+        "description": "A diatomic simple substance of fluorine. It is the most reactive halogen.",
+        "safety": "Extremely toxic and highly reactive gas. Very dangerous on contact or inhalation.",
+        "properties": {
+            "state": "gas",
+            "appearance": "pale yellow gas",
+            "class": "halogen"
+        },
+        "oxidation_states": {
+            "F": "0"
+        },
+        "reacts_with": [
+            "hydrogen",
+            "metals",
+            "many nonmetals"
+        ],
+        "typical_reactions": [
+            "H2 + F2 -> 2HF",
+            "2Na + F2 -> 2NaF"
+        ]
+    },
+    {
+        "formula": "Cl2",
+        "name": "Chlorine",
+        "type": "simple substance",
+        "description": "A diatomic simple substance of chlorine. It is a reactive halogen used in water treatment and chemical production.",
+        "safety": "Toxic gas. Irritates eyes, skin, and the respiratory system.",
+        "properties": {
+            "state": "gas",
+            "appearance": "greenish-yellow gas",
+            "class": "halogen"
+        },
+        "oxidation_states": {
+            "Cl": "0"
+        },
+        "reacts_with": [
+            "hydrogen",
+            "metals",
+            "water",
+            "alkalis"
+        ],
+        "typical_reactions": [
+            "H2 + Cl2 -> 2HCl",
+            "2Na + Cl2 -> 2NaCl",
+            "Cl2 + H2O -> HCl + HClO"
+        ]
+    },
+    {
+        "formula": "Br2",
+        "name": "Bromine",
+        "type": "simple substance",
+        "description": "A diatomic simple substance of bromine. It is one of the few nonmetals that is liquid at room temperature.",
+        "safety": "Toxic and corrosive. Its vapors are dangerous and irritating.",
+        "properties": {
+            "state": "liquid",
+            "appearance": "red-brown liquid",
+            "class": "halogen"
+        },
+        "oxidation_states": {
+            "Br": "0"
+        },
+        "reacts_with": [
+            "hydrogen",
+            "metals",
+            "alkalis"
+        ],
+        "typical_reactions": [
+            "H2 + Br2 -> 2HBr",
+            "2Na + Br2 -> 2NaBr"
+        ]
+    },
+    {
+        "formula": "I2",
+        "name": "Iodine",
+        "type": "simple substance",
+        "description": "A diatomic simple substance of iodine. It is a halogen known for its dark crystals and violet vapor.",
+        "safety": "Harmful if swallowed or inhaled in significant amounts. Can irritate skin and eyes.",
+        "properties": {
+            "state": "solid",
+            "appearance": "dark violet-black crystals",
+            "class": "halogen"
+        },
+        "oxidation_states": {
+            "I": "0"
+        },
+        "reacts_with": [
+            "hydrogen",
+            "metals"
+        ],
+        "typical_reactions": [
+            "H2 + I2 -> 2HI",
+            "2Na + I2 -> 2NaI"
+        ]
+    },
+    {
+        "formula": "N2O3",
+        "name": "Dinitrogen trioxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of nitrogen corresponding to nitrous acid.",
+        "safety": "Toxic and unstable oxide. Dangerous if inhaled.",
+        "properties": {
+            "state": "liquid / unstable compound",
+            "appearance": "dark blue liquid at low temperature",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "N": "+3",
+            "O": "-2"
+        },
+        "related_acid": "HNO2",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "N2O3 + H2O -> 2HNO2"
+            ],
+            "with_bases": [
+                "N2O3 + 2NaOH -> 2NaNO2 + H2O"
+            ],
+            "with_basic_oxides": [
+                "N2O3 + CaO -> Ca(NO2)2"
+            ]
+        }
+    },
+    {
+        "formula": "N2O5",
+        "name": "Dinitrogen pentoxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of nitrogen corresponding to nitric acid.",
+        "safety": "Strong oxidizer and dangerous substance. Can react violently with other materials.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white crystalline solid",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "N": "+5",
+            "O": "-2"
+        },
+        "related_acid": "HNO3",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "N2O5 + H2O -> 2HNO3"
+            ],
+            "with_bases": [
+                "N2O5 + 2NaOH -> 2NaNO3 + H2O"
+            ],
+            "with_basic_oxides": [
+                "N2O5 + CaO -> Ca(NO3)2"
+            ]
+        }
+    },
+    {
+        "formula": "CO2",
+        "name": "Carbon dioxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of carbon corresponding to carbonic acid.",
+        "safety": "Safe in low concentrations, but dangerous in confined spaces because it can displace oxygen.",
+        "properties": {
+            "state": "gas",
+            "appearance": "colorless gas",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "C": "+4",
+            "O": "-2"
+        },
+        "related_acid": "H2CO3",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "CO2 + H2O -> H2CO3"
+            ],
+            "with_bases": [
+                "CO2 + 2NaOH -> Na2CO3 + H2O"
+            ],
+            "with_basic_oxides": [
+                "CO2 + CaO -> CaCO3"
+            ]
+        }
+    },
+    {
+        "formula": "SiO2",
+        "name": "Silicon dioxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of silicon corresponding to silicic acid in school chemistry classification.",
+        "safety": "Generally safe in bulk form, but fine silica dust is dangerous when inhaled for long periods.",
+        "properties": {
+            "state": "solid",
+            "appearance": "colorless or white solid",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "Si": "+4",
+            "O": "-2"
+        },
+        "related_acid": "H2SiO3",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid (theoretical school-chemistry relation)",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "SiO2 + H2O -> H2SiO3"
+            ],
+            "with_bases": [
+                "SiO2 + 2NaOH -> Na2SiO3 + H2O"
+            ],
+            "with_basic_oxides": [
+                "SiO2 + CaO -> CaSiO3"
+            ]
+        }
+    },
+    {
+        "formula": "SO2",
+        "name": "Sulfur dioxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of sulfur corresponding to sulfurous acid.",
+        "safety": "Toxic gas. Irritates eyes and the respiratory system.",
+        "properties": {
+            "state": "gas",
+            "appearance": "colorless gas with a sharp smell",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "S": "+4",
+            "O": "-2"
+        },
+        "related_acid": "H2SO3",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "SO2 + H2O -> H2SO3"
+            ],
+            "with_bases": [
+                "SO2 + 2NaOH -> Na2SO3 + H2O"
+            ],
+            "with_basic_oxides": [
+                "SO2 + CaO -> CaSO3"
+            ]
+        }
+    },
+    {
+        "formula": "SO3",
+        "name": "Sulfur trioxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of sulfur corresponding to sulfuric acid.",
+        "safety": "Corrosive and dangerous. Reacts violently with water and moisture.",
+        "properties": {
+            "state": "liquid / solid depending on temperature",
+            "appearance": "colorless to white substance",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "S": "+6",
+            "O": "-2"
+        },
+        "related_acid": "H2SO4",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "SO3 + H2O -> H2SO4"
+            ],
+            "with_bases": [
+                "SO3 + 2NaOH -> Na2SO4 + H2O"
+            ],
+            "with_basic_oxides": [
+                "SO3 + MgO -> MgSO4"
+            ]
+        }
+    },
+    {
+        "formula": "P2O5",
+        "name": "Phosphorus(V) oxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of phosphorus corresponding to phosphoric acid.",
+        "safety": "Corrosive and strongly dehydrating substance. Reacts with water releasing heat.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "P": "+5",
+            "O": "-2"
+        },
+        "related_acid": "H3PO4",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "P2O5 + 3H2O -> 2H3PO4"
+            ],
+            "with_bases": [
+                "P2O5 + 6NaOH -> 2Na3PO4 + 3H2O"
+            ],
+            "with_basic_oxides": [
+                "P2O5 + 3CaO -> Ca3(PO4)2"
+            ]
+        }
+    },
+    {
+        "formula": "Cl2O7",
+        "name": "Dichlorine heptoxide",
+        "type": "acidic oxide",
+        "description": "An acidic oxide of chlorine corresponding to perchloric acid.",
+        "safety": "Very dangerous, unstable, and strongly oxidizing substance. Can explode on heating or shock.",
+        "properties": {
+            "state": "liquid",
+            "appearance": "colorless oily liquid",
+            "class": "acidic oxide"
+        },
+        "oxidation_states": {
+            "Cl": "+7",
+            "O": "-2"
+        },
+        "related_acid": "HClO4",
+        "reaction_patterns": {
+            "with_water": "acidic oxide + water -> acid",
+            "with_bases": "acidic oxide + base -> salt + water",
+            "with_basic_oxides": "acidic oxide + basic oxide -> salt"
+        },
+        "example_reactions": {
+            "with_water": [
+                "Cl2O7 + H2O -> 2HClO4"
+            ],
+            "with_bases": [
+                "Cl2O7 + 2NaOH -> 2NaClO4 + H2O"
+            ],
+            "with_basic_oxides": [
+                "Cl2O7 + CaO -> Ca(ClO4)2"
+            ]
+        }
+    },
+    {
+        "formula": "HCl",
+        "name": "Hydrochloric acid",
+        "type": "acid",
+        "description": "A strong monobasic acid widely used in laboratories, industry, and naturally present in gastric juice.",
+        "safety": "Corrosive. Can cause burns and irritation.",
+        "properties": {
+            "state": "aqueous solution",
+            "strength": "strong acid",
+            "basicity": "monobasic acid",
+            "class": "oxygen-free acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "Cl": "-1"
+        },
+        "related_oxide": null,
+        "reaction_patterns": {
+            "with_indicators": "acids change the color of acid-base indicators",
+            "with_metals": "acid + metal (before hydrogen in the activity series) -> salt + hydrogen",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "acid + salt -> reaction occurs if gas, precipitate, or weak electrolyte / weak acid is formed"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "blue litmus -> red",
+                "methyl orange -> red",
+                "phenolphthalein -> colorless"
+            ],
+            "with_metals": [
+                "Zn + 2HCl -> ZnCl2 + H2",
+                "Mg + 2HCl -> MgCl2 + H2"
+            ],
+            "with_basic_oxides": [
+                "CaO + 2HCl -> CaCl2 + H2O",
+                "CuO + 2HCl -> CuCl2 + H2O"
+            ],
+            "with_bases": [
+                "HCl + NaOH -> NaCl + H2O",
+                "2HCl + Ca(OH)2 -> CaCl2 + 2H2O"
+            ],
+            "with_salts": [
+                "2HCl + Na2CO3 -> 2NaCl + H2O + CO2",
+                "2HCl + Na2SO3 -> 2NaCl + H2O + SO2",
+                "2HCl + Na2SiO3 -> 2NaCl + H2SiO3"
+            ]
+        }
+    },
+    {
+        "formula": "H2SO4",
+        "name": "Sulfuric acid",
+        "type": "acid",
+        "description": "A strong dibasic acid widely used in batteries, fertilizers, laboratories, and chemical industry.",
+        "safety": "Highly corrosive. Causes severe burns. Concentrated sulfuric acid is also a strong dehydrating agent.",
+        "properties": {
+            "state": "liquid / aqueous solution",
+            "strength": "strong acid",
+            "basicity": "dibasic acid",
+            "class": "oxygen-containing acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "S": "+6",
+            "O": "-2"
+        },
+        "related_oxide": "SO3",
+        "reaction_patterns": {
+            "with_indicators": "acids change the color of acid-base indicators",
+            "with_metals": "dilute acid + metal (before hydrogen in the activity series) -> salt + hydrogen",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "acid + salt -> reaction occurs if gas, precipitate, or weak electrolyte / weak acid is formed"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "blue litmus -> red",
+                "methyl orange -> red",
+                "phenolphthalein -> colorless"
+            ],
+            "with_metals": [
+                "Zn + H2SO4(dilute) -> ZnSO4 + H2",
+                "Mg + H2SO4(dilute) -> MgSO4 + H2"
+            ],
+            "with_basic_oxides": [
+                "CaO + H2SO4 -> CaSO4 + H2O",
+                "CuO + H2SO4 -> CuSO4 + H2O"
+            ],
+            "with_bases": [
+                "H2SO4 + 2NaOH -> Na2SO4 + 2H2O",
+                "H2SO4 + Ca(OH)2 -> CaSO4 + 2H2O"
+            ],
+            "with_salts": [
+                "H2SO4 + Na2CO3 -> Na2SO4 + H2O + CO2",
+                "H2SO4 + Na2SO3 -> Na2SO4 + H2O + SO2"
+            ]
+        },
+        "special_cases": {
+            "concentrated_acid_behavior": "Concentrated sulfuric acid acts as an oxidizing agent and often does not release hydrogen when reacting with metals.",
+            "examples": [
+                "Cu + 2H2SO4(conc) -> CuSO4 + SO2 + 2H2O",
+                "C + 2H2SO4(conc) -> CO2 + 2SO2 + 2H2O"
+            ]
+        }
+    },
+    {
+        "formula": "HNO3",
+        "name": "Nitric acid",
+        "type": "acid",
+        "description": "A strong monobasic acid used in fertilizers, explosives, and chemical synthesis. It is also a strong oxidizing agent.",
+        "safety": "Highly corrosive and oxidizing. Dangerous on contact with skin and reactive with many substances.",
+        "properties": {
+            "state": "liquid / aqueous solution",
+            "strength": "strong acid",
+            "basicity": "monobasic acid",
+            "class": "oxygen-containing acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "N": "+5",
+            "O": "-2"
+        },
+        "related_oxide": "N2O5",
+        "reaction_patterns": {
+            "with_indicators": "acids change the color of acid-base indicators",
+            "with_metals": "nitric acid reacts with many metals as an oxidizing acid; hydrogen is usually not released",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "acid + salt -> reaction occurs if gas, precipitate, or weak electrolyte / weak acid is formed"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "blue litmus -> red",
+                "methyl orange -> red",
+                "phenolphthalein -> colorless"
+            ],
+            "with_metals": [
+                "3Cu + 8HNO3(dilute) -> 3Cu(NO3)2 + 2NO + 4H2O",
+                "Cu + 4HNO3(conc) -> Cu(NO3)2 + 2NO2 + 2H2O"
+            ],
+            "with_basic_oxides": [
+                "CaO + 2HNO3 -> Ca(NO3)2 + H2O",
+                "CuO + 2HNO3 -> Cu(NO3)2 + H2O"
+            ],
+            "with_bases": [
+                "HNO3 + NaOH -> NaNO3 + H2O",
+                "2HNO3 + Ca(OH)2 -> Ca(NO3)2 + 2H2O"
+            ],
+            "with_salts": [
+                "2HNO3 + Na2CO3 -> 2NaNO3 + H2O + CO2"
+            ]
+        },
+        "special_cases": {
+            "oxidizing_acid_behavior": "Nitric acid is a strong oxidizing acid. In reactions with metals, hydrogen is usually not released.",
+            "examples": [
+                "3Cu + 8HNO3(dilute) -> 3Cu(NO3)2 + 2NO + 4H2O",
+                "Cu + 4HNO3(conc) -> Cu(NO3)2 + 2NO2 + 2H2O"
+            ]
+        }
+    },
+    {
+        "formula": "H3PO4",
+        "name": "Phosphoric acid",
+        "type": "acid",
+        "description": "A medium-strength tribasic acid used in fertilizers, rust removal, and the food industry.",
+        "safety": "Can cause irritation, especially in concentrated form.",
+        "properties": {
+            "state": "aqueous solution",
+            "strength": "medium acid",
+            "basicity": "tribasic acid",
+            "class": "oxygen-containing acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "P": "+5",
+            "O": "-2"
+        },
+        "related_oxide": "P2O5",
+        "reaction_patterns": {
+            "with_indicators": "acids change the color of acid-base indicators",
+            "with_metals": "acid + active metal -> salt + hydrogen",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "acid + salt -> reaction occurs if gas, precipitate, or weak electrolyte / weak acid is formed"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "blue litmus -> red",
+                "methyl orange -> red",
+                "phenolphthalein -> colorless"
+            ],
+            "with_metals": [
+                "2H3PO4 + 3Mg -> Mg3(PO4)2 + 3H2"
+            ],
+            "with_basic_oxides": [
+                "2H3PO4 + 3CaO -> Ca3(PO4)2 + 3H2O"
+            ],
+            "with_bases": [
+                "H3PO4 + 3NaOH -> Na3PO4 + 3H2O",
+                "2H3PO4 + 3Ca(OH)2 -> Ca3(PO4)2 + 6H2O"
+            ],
+            "with_salts": [
+                "2H3PO4 + 3Na2CO3 -> 2Na3PO4 + 3H2O + 3CO2"
+            ]
+        }
+    },
+    {
+        "formula": "H2CO3",
+        "name": "Carbonic acid",
+        "type": "acid",
+        "description": "A weak dibasic acid formed when carbon dioxide dissolves in water.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "exists mainly in aqueous solution",
+            "strength": "weak acid",
+            "basicity": "dibasic acid",
+            "class": "oxygen-containing acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "C": "+4",
+            "O": "-2"
+        },
+        "related_oxide": "CO2",
+        "reaction_patterns": {
+            "with_indicators": "weak acids also change acid-base indicators",
+            "with_metals": "acid + active metal -> salt + hydrogen",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "acid + salt reactions are limited because carbonic acid is weak and unstable"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "blue litmus -> red"
+            ],
+            "with_metals": [
+                "H2CO3 + Mg -> MgCO3 + H2"
+            ],
+            "with_basic_oxides": [
+                "H2CO3 + CaO -> CaCO3 + H2O"
+            ],
+            "with_bases": [
+                "H2CO3 + 2NaOH -> Na2CO3 + 2H2O"
+            ],
+            "with_salts": [
+                "no common school-level salt reaction pattern stronger than mineral acids"
+            ]
+        }
+    },
+    {
+        "formula": "H2SO3",
+        "name": "Sulfurous acid",
+        "type": "acid",
+        "description": "A weak dibasic acid formed when sulfur dioxide dissolves in water.",
+        "safety": "Irritating in concentrated solutions and unstable in normal conditions.",
+        "properties": {
+            "state": "exists mainly in aqueous solution",
+            "strength": "weak acid",
+            "basicity": "dibasic acid",
+            "class": "oxygen-containing acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "S": "+4",
+            "O": "-2"
+        },
+        "related_oxide": "SO2",
+        "reaction_patterns": {
+            "with_indicators": "acids change the color of acid-base indicators",
+            "with_metals": "acid + active metal -> salt + hydrogen",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "acid + salt -> possible if reaction goes to completion"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "blue litmus -> red"
+            ],
+            "with_metals": [
+                "H2SO3 + Mg -> MgSO3 + H2"
+            ],
+            "with_basic_oxides": [
+                "H2SO3 + CaO -> CaSO3 + H2O"
+            ],
+            "with_bases": [
+                "H2SO3 + 2NaOH -> Na2SO3 + 2H2O"
+            ],
+            "with_salts": [
+                "H2SO3 + Na2CO3 -> Na2SO3 + H2O + CO2"
+            ]
+        }
+    },
+    {
+        "formula": "H2SiO3",
+        "name": "Silicic acid",
+        "type": "acid",
+        "description": "A very weak acid corresponding to silicon dioxide in school chemistry classification.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "weakly soluble / often represented theoretically in school chemistry",
+            "strength": "very weak acid",
+            "basicity": "dibasic acid",
+            "class": "oxygen-containing acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "Si": "+4",
+            "O": "-2"
+        },
+        "related_oxide": "SiO2",
+        "reaction_patterns": {
+            "with_indicators": "very weak acids have weak effect on indicators",
+            "with_metals": "not typically considered in school chemistry as a common reaction",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "usually considered in reverse direction when stronger acids displace silicic acid from silicates"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "very weak acidic behavior"
+            ],
+            "with_metals": [
+                "not a typical school reaction"
+            ],
+            "with_basic_oxides": [
+                "H2SiO3 + CaO -> CaSiO3 + H2O"
+            ],
+            "with_bases": [
+                "H2SiO3 + 2NaOH -> Na2SiO3 + 2H2O"
+            ],
+            "with_salts": [
+                "2HCl + Na2SiO3 -> 2NaCl + H2SiO3"
+            ]
+        }
+    },
+    {
+        "formula": "HClO4",
+        "name": "Perchloric acid",
+        "type": "acid",
+        "description": "A very strong monobasic acid and powerful oxidizing agent in concentrated form.",
+        "safety": "Highly corrosive and dangerous. Concentrated perchloric acid is a strong oxidizer and may react violently.",
+        "properties": {
+            "state": "aqueous solution / liquid",
+            "strength": "very strong acid",
+            "basicity": "monobasic acid",
+            "class": "oxygen-containing acid"
+        },
+        "oxidation_states": {
+            "H": "+1",
+            "Cl": "+7",
+            "O": "-2"
+        },
+        "related_oxide": "Cl2O7",
+        "reaction_patterns": {
+            "with_indicators": "acids change the color of acid-base indicators",
+            "with_metals": "acid + active metal -> salt + hydrogen (theoretically), but concentrated acid is strongly oxidizing",
+            "with_basic_oxides": "acid + basic oxide -> salt + water",
+            "with_bases": "acid + base -> salt + water",
+            "with_salts": "acid + salt -> reaction possible if products drive the reaction"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "blue litmus -> red",
+                "methyl orange -> red"
+            ],
+            "with_metals": [
+                "2HClO4 + Zn -> Zn(ClO4)2 + H2"
+            ],
+            "with_basic_oxides": [
+                "2HClO4 + CaO -> Ca(ClO4)2 + H2O"
+            ],
+            "with_bases": [
+                "HClO4 + NaOH -> NaClO4 + H2O",
+                "2HClO4 + Ca(OH)2 -> Ca(ClO4)2 + 2H2O"
+            ],
+            "with_salts": [
+                "depends on reaction conditions and product stability"
+            ]
+        }
+    },
+    {
+        "formula": "Li2O",
+        "name": "Lithium oxide",
+        "type": "basic oxide",
+        "description": "A basic oxide of lithium. It reacts with water to form lithium hydroxide.",
+        "safety": "Corrosive. Reacts with water and moisture.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid",
+            "class": "basic oxide",
+            "water_reactivity": "reacts with water"
+        },
+        "oxidation_states": {
+            "Li": "+1",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "basic oxide of an active metal + water -> base",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "not typical"
+        },
+        "example_reactions": {
+            "with_water": [
+                "Li2O + H2O -> 2LiOH"
+            ],
+            "with_acids": [
+                "Li2O + 2HCl -> 2LiCl + H2O"
+            ],
+            "with_acidic_oxides": [
+                "Li2O + CO2 -> Li2CO3"
+            ],
+            "with_hydrogen": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "Na2O",
+        "name": "Sodium oxide",
+        "type": "basic oxide",
+        "description": "A strongly basic oxide of sodium. It reacts vigorously with water to form sodium hydroxide.",
+        "safety": "Corrosive. Reacts violently with water and moisture.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid",
+            "class": "basic oxide",
+            "water_reactivity": "reacts vigorously with water"
+        },
+        "oxidation_states": {
+            "Na": "+1",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "basic oxide of an active metal + water -> base",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "not typical"
+        },
+        "example_reactions": {
+            "with_water": [
+                "Na2O + H2O -> 2NaOH"
+            ],
+            "with_acids": [
+                "Na2O + 2HCl -> 2NaCl + H2O"
+            ],
+            "with_acidic_oxides": [
+                "Na2O + CO2 -> Na2CO3",
+                "Na2O + SO3 -> Na2SO4"
+            ],
+            "with_hydrogen": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "K2O",
+        "name": "Potassium oxide",
+        "type": "basic oxide",
+        "description": "A strongly basic oxide of potassium. It reacts with water to form potassium hydroxide.",
+        "safety": "Highly corrosive. Reacts violently with water.",
+        "properties": {
+            "state": "solid",
+            "appearance": "pale yellow or white solid",
+            "class": "basic oxide",
+            "water_reactivity": "reacts vigorously with water"
+        },
+        "oxidation_states": {
+            "K": "+1",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "basic oxide of an active metal + water -> base",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "not typical"
+        },
+        "example_reactions": {
+            "with_water": [
+                "K2O + H2O -> 2KOH"
+            ],
+            "with_acids": [
+                "K2O + 2HCl -> 2KCl + H2O"
+            ],
+            "with_acidic_oxides": [
+                "K2O + CO2 -> K2CO3"
+            ],
+            "with_hydrogen": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "MgO",
+        "name": "Magnesium oxide",
+        "type": "basic oxide",
+        "description": "A basic oxide of magnesium. It is less reactive with water than alkali metal oxides.",
+        "safety": "Low hazard in bulk form; dust may irritate eyes and lungs.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white powder or solid",
+            "class": "basic oxide",
+            "water_reactivity": "reacts weakly with water"
+        },
+        "oxidation_states": {
+            "Mg": "+2",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "some basic oxides react weakly with water to form bases",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "not typical"
+        },
+        "example_reactions": {
+            "with_water": [
+                "MgO + H2O -> Mg(OH)2"
+            ],
+            "with_acids": [
+                "MgO + 2HCl -> MgCl2 + H2O",
+                "MgO + H2SO4 -> MgSO4 + H2O"
+            ],
+            "with_acidic_oxides": [
+                "MgO + SO3 -> MgSO4",
+                "MgO + CO2 -> MgCO3"
+            ],
+            "with_hydrogen": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "CaO",
+        "name": "Calcium oxide",
+        "type": "basic oxide",
+        "description": "A strongly basic oxide of calcium, also called quicklime. It reacts with water to form calcium hydroxide.",
+        "safety": "Corrosive. Reacts with water releasing heat.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid",
+            "class": "basic oxide",
+            "water_reactivity": "reacts with water"
+        },
+        "oxidation_states": {
+            "Ca": "+2",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "basic oxide of an active metal + water -> base",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "not typical"
+        },
+        "example_reactions": {
+            "with_water": [
+                "CaO + H2O -> Ca(OH)2"
+            ],
+            "with_acids": [
+                "CaO + 2HCl -> CaCl2 + H2O",
+                "CaO + H2SO4 -> CaSO4 + H2O"
+            ],
+            "with_acidic_oxides": [
+                "CaO + CO2 -> CaCO3",
+                "CaO + SO2 -> CaSO3"
+            ],
+            "with_hydrogen": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "BaO",
+        "name": "Barium oxide",
+        "type": "basic oxide",
+        "description": "A strongly basic oxide of barium. It reacts with water to form barium hydroxide.",
+        "safety": "Corrosive and toxic. Handle with care.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white or yellowish solid",
+            "class": "basic oxide",
+            "water_reactivity": "reacts with water"
+        },
+        "oxidation_states": {
+            "Ba": "+2",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "basic oxide of an active metal + water -> base",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "not typical"
+        },
+        "example_reactions": {
+            "with_water": [
+                "BaO + H2O -> Ba(OH)2"
+            ],
+            "with_acids": [
+                "BaO + 2HCl -> BaCl2 + H2O"
+            ],
+            "with_acidic_oxides": [
+                "BaO + CO2 -> BaCO3",
+                "BaO + SO3 -> BaSO4"
+            ],
+            "with_hydrogen": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "FeO",
+        "name": "Iron(II) oxide",
+        "type": "basic oxide",
+        "description": "A basic oxide of iron in the +2 oxidation state.",
+        "safety": "Low hazard under normal conditions; dust may irritate.",
+        "properties": {
+            "state": "solid",
+            "appearance": "black solid",
+            "class": "basic oxide",
+            "water_reactivity": "does not react with water under normal conditions"
+        },
+        "oxidation_states": {
+            "Fe": "+2",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "not typical",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "oxides of less active metals can be reduced by hydrogen"
+        },
+        "example_reactions": {
+            "with_water": [
+                "does not react with water under normal conditions"
+            ],
+            "with_acids": [
+                "FeO + 2HCl -> FeCl2 + H2O",
+                "FeO + H2SO4 -> FeSO4 + H2O"
+            ],
+            "with_acidic_oxides": [
+                "FeO + SO3 -> FeSO4"
+            ],
+            "with_hydrogen": [
+                "not a standard school example for hydrogen reduction"
+            ]
+        }
+    },
+    {
+        "formula": "Fe2O3",
+        "name": "Iron(III) oxide",
+        "type": "basic oxide",
+        "description": "A common basic oxide of iron in the +3 oxidation state, found in rust and ores.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "red-brown solid",
+            "class": "basic oxide",
+            "water_reactivity": "does not react with water under normal conditions"
+        },
+        "oxidation_states": {
+            "Fe": "+3",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "not typical",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "some oxides of less active metals are reduced by hydrogen"
+        },
+        "example_reactions": {
+            "with_water": [
+                "does not react with water under normal conditions"
+            ],
+            "with_acids": [
+                "Fe2O3 + 6HCl -> 2FeCl3 + 3H2O",
+                "Fe2O3 + 3H2SO4 -> Fe2(SO4)3 + 3H2O"
+            ],
+            "with_acidic_oxides": [
+                "Fe2O3 + 3SO3 -> Fe2(SO4)3"
+            ],
+            "with_hydrogen": [
+                "Fe2O3 + 3H2 -> 2Fe + 3H2O"
+            ]
+        }
+    },
+    {
+        "formula": "CuO",
+        "name": "Copper(II) oxide",
+        "type": "basic oxide",
+        "description": "A basic oxide of copper. It is a common black oxide used in school chemistry and laboratory reactions.",
+        "safety": "Harmful if swallowed or inhaled. Dust may irritate eyes and skin.",
+        "properties": {
+            "state": "solid",
+            "appearance": "black solid",
+            "class": "basic oxide",
+            "water_reactivity": "does not react with water under normal conditions"
+        },
+        "oxidation_states": {
+            "Cu": "+2",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_water": "not typical",
+            "with_acids": "basic oxide + acid -> salt + water",
+            "with_acidic_oxides": "basic oxide + acidic oxide -> salt",
+            "with_hydrogen": "oxides of less active metals can be reduced by hydrogen"
+        },
+        "example_reactions": {
+            "with_water": [
+                "does not react with water under normal conditions"
+            ],
+            "with_acids": [
+                "CuO + 2HCl -> CuCl2 + H2O",
+                "CuO + H2SO4 -> CuSO4 + H2O"
+            ],
+            "with_acidic_oxides": [
+                "CuO + SO3 -> CuSO4"
+            ],
+            "with_hydrogen": [
+                "CuO + H2 -> Cu + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "NaOH",
+        "name": "Sodium hydroxide",
+        "type": "alkali",
+        "description": "A strong soluble base (alkali) widely used in laboratories, industry, soap making, and cleaning products.",
+        "safety": "Highly corrosive. Causes severe burns to skin and eyes.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "strength": "strong base",
+            "solubility": "highly soluble in water",
+            "class": "alkali"
+        },
+        "oxidation_states": {
+            "Na": "+1",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_indicators": "alkalis change the color of acid-base indicators",
+            "with_acids": "alkali + acid -> salt + water",
+            "with_acidic_oxides": "alkali + acidic oxide -> salt + water",
+            "with_salts": "alkali + salt -> reaction occurs if an insoluble hydroxide / precipitate is formed",
+            "with_amphoteric_compounds": "alkali reacts with amphoteric oxides and hydroxides to form complex salts / aluminates / zincates"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "litmus -> blue",
+                "methyl orange -> yellow",
+                "phenolphthalein -> pink"
+            ],
+            "with_acids": [
+                "NaOH + HCl -> NaCl + H2O",
+                "2NaOH + H2SO4 -> Na2SO4 + 2H2O"
+            ],
+            "with_acidic_oxides": [
+                "2NaOH + CO2 -> Na2CO3 + H2O",
+                "2NaOH + SO2 -> Na2SO3 + H2O",
+                "2NaOH + SO3 -> Na2SO4 + H2O"
+            ],
+            "with_salts": [
+                "2NaOH + CuSO4 -> Cu(OH)2 + Na2SO4",
+                "3NaOH + FeCl3 -> Fe(OH)3 + 3NaCl"
+            ],
+            "with_amphoteric_compounds": [
+                "ZnO + 2NaOH -> Na2ZnO2 + H2O",
+                "Al2O3 + 2NaOH -> 2NaAlO2 + H2O",
+                "Al(OH)3 + NaOH -> Na[Al(OH)4]"
+            ]
+        }
+    },
+    {
+        "formula": "KOH",
+        "name": "Potassium hydroxide",
+        "type": "alkali",
+        "description": "A strong soluble base (alkali) used in laboratories, batteries, soap production, and chemical industry.",
+        "safety": "Highly corrosive. Causes severe burns and irritation.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "strength": "strong base",
+            "solubility": "highly soluble in water",
+            "class": "alkali"
+        },
+        "oxidation_states": {
+            "K": "+1",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_indicators": "alkalis change the color of acid-base indicators",
+            "with_acids": "alkali + acid -> salt + water",
+            "with_acidic_oxides": "alkali + acidic oxide -> salt + water",
+            "with_salts": "alkali + salt -> reaction occurs if an insoluble hydroxide / precipitate is formed",
+            "with_amphoteric_compounds": "alkali reacts with amphoteric oxides and hydroxides"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "litmus -> blue",
+                "methyl orange -> yellow",
+                "phenolphthalein -> pink"
+            ],
+            "with_acids": [
+                "KOH + HCl -> KCl + H2O",
+                "2KOH + H2SO4 -> K2SO4 + 2H2O"
+            ],
+            "with_acidic_oxides": [
+                "2KOH + CO2 -> K2CO3 + H2O",
+                "2KOH + SO2 -> K2SO3 + H2O"
+            ],
+            "with_salts": [
+                "2KOH + CuSO4 -> Cu(OH)2 + K2SO4",
+                "3KOH + FeCl3 -> Fe(OH)3 + 3KCl"
+            ],
+            "with_amphoteric_compounds": [
+                "ZnO + 2KOH -> K2ZnO2 + H2O",
+                "Al2O3 + 2KOH -> 2KAlO2 + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Ca(OH)2",
+        "name": "Calcium hydroxide",
+        "type": "alkali",
+        "description": "A moderately soluble base known as slaked lime. It is used in construction, water treatment, and laboratory chemistry.",
+        "safety": "Irritating to skin, eyes, and respiratory tract.",
+        "properties": {
+            "state": "solid / aqueous suspension or solution",
+            "strength": "strong base",
+            "solubility": "slightly soluble in water",
+            "class": "alkali"
+        },
+        "oxidation_states": {
+            "Ca": "+2",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_indicators": "alkalis change the color of acid-base indicators",
+            "with_acids": "alkali + acid -> salt + water",
+            "with_acidic_oxides": "alkali + acidic oxide -> salt + water",
+            "with_salts": "alkali + salt -> reaction occurs if an insoluble hydroxide / precipitate is formed",
+            "with_amphoteric_compounds": "can react with amphoteric compounds under suitable conditions"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "litmus -> blue",
+                "methyl orange -> yellow",
+                "phenolphthalein -> pink"
+            ],
+            "with_acids": [
+                "Ca(OH)2 + 2HCl -> CaCl2 + 2H2O",
+                "Ca(OH)2 + H2SO4 -> CaSO4 + 2H2O"
+            ],
+            "with_acidic_oxides": [
+                "Ca(OH)2 + CO2 -> CaCO3 + H2O",
+                "Ca(OH)2 + SO2 -> CaSO3 + H2O"
+            ],
+            "with_salts": [
+                "Ca(OH)2 + Na2CO3 -> CaCO3 + 2NaOH",
+                "3Ca(OH)2 + 2FeCl3 -> 2Fe(OH)3 + 3CaCl2"
+            ],
+            "with_amphoteric_compounds": [
+                "limited compared with NaOH and KOH; usually strong alkalis are the main school examples"
+            ]
+        }
+    },
+    {
+        "formula": "Ba(OH)2",
+        "name": "Barium hydroxide",
+        "type": "alkali",
+        "description": "A strong soluble base of barium used in laboratories and some industrial processes.",
+        "safety": "Toxic and corrosive. Handle with great care.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "strength": "strong base",
+            "solubility": "soluble in water",
+            "class": "alkali"
+        },
+        "oxidation_states": {
+            "Ba": "+2",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_indicators": "alkalis change the color of acid-base indicators",
+            "with_acids": "alkali + acid -> salt + water",
+            "with_acidic_oxides": "alkali + acidic oxide -> salt + water",
+            "with_salts": "alkali + salt -> reaction occurs if an insoluble hydroxide / precipitate is formed",
+            "with_amphoteric_compounds": "can react with amphoteric compounds under suitable conditions"
+        },
+        "example_reactions": {
+            "with_indicators": [
+                "litmus -> blue",
+                "methyl orange -> yellow",
+                "phenolphthalein -> pink"
+            ],
+            "with_acids": [
+                "Ba(OH)2 + 2HCl -> BaCl2 + 2H2O",
+                "Ba(OH)2 + H2SO4 -> BaSO4 + 2H2O"
+            ],
+            "with_acidic_oxides": [
+                "Ba(OH)2 + CO2 -> BaCO3 + H2O",
+                "Ba(OH)2 + SO3 -> BaSO4 + H2O"
+            ],
+            "with_salts": [
+                "Ba(OH)2 + Na2SO4 -> BaSO4 + 2NaOH",
+                "3Ba(OH)2 + 2FeCl3 -> 2Fe(OH)3 + 3BaCl2"
+            ],
+            "with_amphoteric_compounds": [
+                "not the main school example; strong alkalis such as NaOH and KOH are more commonly used"
+            ]
+        }
+    },
+    {
+        "formula": "Cu(OH)2",
+        "name": "Copper(II) hydroxide",
+        "type": "insoluble base",
+        "description": "An insoluble blue hydroxide of copper(II), commonly formed as a precipitate in exchange reactions.",
+        "safety": "Harmful if swallowed. May irritate skin and eyes.",
+        "properties": {
+            "state": "solid",
+            "appearance": "blue precipitate",
+            "solubility": "insoluble in water",
+            "class": "insoluble base"
+        },
+        "oxidation_states": {
+            "Cu": "+2",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_acids": "insoluble base + acid -> salt + water",
+            "on_heating": "insoluble base -> basic oxide + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Cu(OH)2 + 2HCl -> CuCl2 + 2H2O",
+                "Cu(OH)2 + H2SO4 -> CuSO4 + 2H2O"
+            ],
+            "on_heating": [
+                "Cu(OH)2 -> CuO + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Fe(OH)2",
+        "name": "Iron(II) hydroxide",
+        "type": "insoluble base",
+        "description": "An insoluble hydroxide of iron(II), usually appearing as a pale green precipitate.",
+        "safety": "Low hazard under normal school-lab conditions; avoid inhalation and contact.",
+        "properties": {
+            "state": "solid",
+            "appearance": "greenish precipitate",
+            "solubility": "insoluble in water",
+            "class": "insoluble base"
+        },
+        "oxidation_states": {
+            "Fe": "+2",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_acids": "insoluble base + acid -> salt + water",
+            "on_heating": "insoluble base -> basic oxide + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Fe(OH)2 + 2HCl -> FeCl2 + 2H2O",
+                "Fe(OH)2 + H2SO4 -> FeSO4 + 2H2O"
+            ],
+            "on_heating": [
+                "Fe(OH)2 -> FeO + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Fe(OH)3",
+        "name": "Iron(III) hydroxide",
+        "type": "insoluble base",
+        "description": "An insoluble hydroxide of iron(III), usually observed as a brown precipitate.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "brown precipitate",
+            "solubility": "insoluble in water",
+            "class": "insoluble base"
+        },
+        "oxidation_states": {
+            "Fe": "+3",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_acids": "insoluble base + acid -> salt + water",
+            "on_heating": "insoluble base -> basic oxide + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Fe(OH)3 + 3HCl -> FeCl3 + 3H2O",
+                "2Fe(OH)3 + 3H2SO4 -> Fe2(SO4)3 + 6H2O"
+            ],
+            "on_heating": [
+                "2Fe(OH)3 -> Fe2O3 + 3H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Mg(OH)2",
+        "name": "Magnesium hydroxide",
+        "type": "insoluble base",
+        "description": "A slightly soluble but usually treated in school chemistry as an insoluble base. Used in medicine as milk of magnesia.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid / precipitate",
+            "solubility": "slightly soluble in water",
+            "class": "insoluble base"
+        },
+        "oxidation_states": {
+            "Mg": "+2",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_acids": "insoluble base + acid -> salt + water",
+            "on_heating": "insoluble base -> basic oxide + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Mg(OH)2 + 2HCl -> MgCl2 + 2H2O",
+                "Mg(OH)2 + H2SO4 -> MgSO4 + 2H2O"
+            ],
+            "on_heating": [
+                "Mg(OH)2 -> MgO + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "NaCl",
+        "name": "Sodium chloride",
+        "type": "salt",
+        "description": "A common soluble salt known as table salt.",
+        "safety": "Generally safe in normal amounts.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white crystals",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Na": "+1",
+            "Cl": "-1"
+        },
+        "reaction_patterns": {
+            "with_acids": "usually no reaction with common strong acids under school conditions",
+            "with_alkalis": "usually no reaction unless an insoluble product forms",
+            "with_salts": "salt + salt -> reaction occurs if a precipitate forms",
+            "with_metals": "not typical under school conditions"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "no typical reaction"
+            ],
+            "with_alkalis": [
+                "no typical reaction"
+            ],
+            "with_salts": [
+                "NaCl + AgNO3 -> AgCl + NaNO3"
+            ],
+            "with_metals": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "CaCO3",
+        "name": "Calcium carbonate",
+        "type": "salt",
+        "description": "An insoluble carbonate found in limestone, chalk, and marble.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid",
+            "solubility": "insoluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Ca": "+2",
+            "C": "+4",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "carbonate + acid -> salt + water + carbon dioxide",
+            "with_alkalis": "not typical",
+            "with_salts": "not typical under school conditions",
+            "with_metals": "not typical"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "CaCO3 + 2HCl -> CaCl2 + H2O + CO2",
+                "CaCO3 + H2SO4 -> CaSO4 + H2O + CO2"
+            ],
+            "with_alkalis": [
+                "not typical"
+            ],
+            "with_salts": [
+                "not typical"
+            ],
+            "with_metals": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "CuSO4",
+        "name": "Copper(II) sulfate",
+        "type": "salt",
+        "description": "A common soluble salt of copper used in school chemistry and laboratory reactions.",
+        "safety": "Harmful if swallowed. Irritating to skin and eyes.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "appearance": "blue crystals",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Cu": "+2",
+            "S": "+6",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "usually no reaction with common acids under school conditions",
+            "with_alkalis": "salt + alkali -> reaction occurs if insoluble hydroxide forms",
+            "with_salts": "salt + salt -> reaction occurs if a precipitate forms",
+            "with_metals": "more active metal displaces less active metal from its salt"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "no typical reaction with HCl or H2SO4 under standard school conditions"
+            ],
+            "with_alkalis": [
+                "CuSO4 + 2NaOH -> Cu(OH)2 + Na2SO4",
+                "CuSO4 + Ca(OH)2 -> Cu(OH)2 + CaSO4"
+            ],
+            "with_salts": [
+                "CuSO4 + BaCl2 -> BaSO4 + CuCl2"
+            ],
+            "with_metals": [
+                "Fe + CuSO4 -> FeSO4 + Cu",
+                "Zn + CuSO4 -> ZnSO4 + Cu"
+            ]
+        }
+    },
+    {
+        "formula": "Na2SO4",
+        "name": "Sodium sulfate",
+        "type": "salt",
+        "description": "A soluble sulfate used in detergents, industry, and laboratory chemistry.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white crystals",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Na": "+1",
+            "S": "+6",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "usually no reaction with common strong acids under school conditions",
+            "with_alkalis": "usually no reaction",
+            "with_salts": "salt + salt -> reaction occurs if precipitate forms",
+            "with_metals": "not typical"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "no typical reaction"
+            ],
+            "with_alkalis": [
+                "no typical reaction"
+            ],
+            "with_salts": [
+                "Na2SO4 + BaCl2 -> BaSO4 + 2NaCl"
+            ],
+            "with_metals": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "BaCl2",
+        "name": "Barium chloride",
+        "type": "salt",
+        "description": "A soluble salt of barium often used to detect sulfate ions.",
+        "safety": "Toxic if swallowed.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "appearance": "white crystals",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Ba": "+2",
+            "Cl": "-1"
+        },
+        "reaction_patterns": {
+            "with_acids": "usually no reaction with common acids under school conditions",
+            "with_alkalis": "usually no reaction unless an insoluble product forms",
+            "with_salts": "salt + salt -> reaction occurs if precipitate forms",
+            "with_metals": "not typical"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "no typical reaction"
+            ],
+            "with_alkalis": [
+                "not typical"
+            ],
+            "with_salts": [
+                "BaCl2 + Na2SO4 -> BaSO4 + 2NaCl",
+                "BaCl2 + CuSO4 -> BaSO4 + CuCl2"
+            ],
+            "with_metals": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "AgNO3",
+        "name": "Silver nitrate",
+        "type": "salt",
+        "description": "A soluble silver salt used in analytical chemistry to detect chloride ions.",
+        "safety": "Oxidizing and irritating. Can stain skin and materials.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "appearance": "colorless crystals",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Ag": "+1",
+            "N": "+5",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "usually no reaction with common strong acids under school conditions",
+            "with_alkalis": "can form silver oxide / unstable hydroxide products",
+            "with_salts": "salt + salt -> reaction occurs if precipitate forms",
+            "with_metals": "more active metal can displace silver"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "no typical reaction"
+            ],
+            "with_alkalis": [
+                "2AgNO3 + 2NaOH -> Ag2O + 2NaNO3 + H2O"
+            ],
+            "with_salts": [
+                "AgNO3 + NaCl -> AgCl + NaNO3"
+            ],
+            "with_metals": [
+                "Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag"
+            ]
+        }
+    },
+    {
+        "formula": "FeCl3",
+        "name": "Iron(III) chloride",
+        "type": "salt",
+        "description": "A soluble iron(III) salt used in laboratory chemistry and water treatment.",
+        "safety": "Corrosive and irritating in concentrated form.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "appearance": "dark yellow to brown crystals",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Fe": "+3",
+            "Cl": "-1"
+        },
+        "reaction_patterns": {
+            "with_acids": "usually no reaction with common acids under school conditions",
+            "with_alkalis": "salt + alkali -> reaction occurs if insoluble hydroxide forms",
+            "with_salts": "salt + salt -> reaction occurs if precipitate forms",
+            "with_metals": "more active metal may displace iron under suitable conditions"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "no typical reaction"
+            ],
+            "with_alkalis": [
+                "FeCl3 + 3NaOH -> Fe(OH)3 + 3NaCl",
+                "2FeCl3 + 3Ca(OH)2 -> 2Fe(OH)3 + 3CaCl2"
+            ],
+            "with_salts": [
+                "FeCl3 + 3AgNO3 -> 3AgCl + Fe(NO3)3"
+            ],
+            "with_metals": [
+                "2FeCl3 + 3Zn -> 3ZnCl2 + 2Fe"
+            ]
+        }
+    },
+    {
+        "formula": "Na2CO3",
+        "name": "Sodium carbonate",
+        "type": "salt",
+        "description": "A soluble carbonate known as soda ash or washing soda.",
+        "safety": "May irritate eyes and skin in concentrated solutions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white crystals or powder",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Na": "+1",
+            "C": "+4",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "carbonate + acid -> salt + water + carbon dioxide",
+            "with_alkalis": "usually no reaction",
+            "with_salts": "salt + salt -> reaction occurs if precipitate forms",
+            "with_metals": "not typical"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Na2CO3 + 2HCl -> 2NaCl + H2O + CO2",
+                "Na2CO3 + H2SO4 -> Na2SO4 + H2O + CO2"
+            ],
+            "with_alkalis": [
+                "not typical"
+            ],
+            "with_salts": [
+                "Na2CO3 + CaCl2 -> CaCO3 + 2NaCl",
+                "Na2CO3 + BaCl2 -> BaCO3 + 2NaCl"
+            ],
+            "with_metals": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "Na2SO3",
+        "name": "Sodium sulfite",
+        "type": "salt",
+        "description": "A soluble sulfite salt that reacts with acids to release sulfur dioxide.",
+        "safety": "May cause irritation. Handle with care in laboratory conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Na": "+1",
+            "S": "+4",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "sulfite + acid -> salt + water + sulfur dioxide",
+            "with_alkalis": "usually no reaction",
+            "with_salts": "possible if insoluble product forms",
+            "with_metals": "not typical"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Na2SO3 + 2HCl -> 2NaCl + H2O + SO2",
+                "Na2SO3 + H2SO4 -> Na2SO4 + H2O + SO2"
+            ],
+            "with_alkalis": [
+                "not typical"
+            ],
+            "with_salts": [
+                "possible with salts forming insoluble sulfites"
+            ],
+            "with_metals": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "Na2SiO3",
+        "name": "Sodium silicate",
+        "type": "salt",
+        "description": "A soluble silicate often called water glass.",
+        "safety": "Alkaline and irritating in concentrated solutions.",
+        "properties": {
+            "state": "solid / aqueous solution",
+            "appearance": "white solid or viscous solution",
+            "solubility": "soluble in water",
+            "class": "normal salt"
+        },
+        "oxidation_states": {
+            "Na": "+1",
+            "Si": "+4",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "silicate + acid -> salt + silicic acid",
+            "with_alkalis": "usually no reaction",
+            "with_salts": "possible if insoluble silicate forms",
+            "with_metals": "not typical"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Na2SiO3 + 2HCl -> 2NaCl + H2SiO3"
+            ],
+            "with_alkalis": [
+                "not typical"
+            ],
+            "with_salts": [
+                "possible with salts forming insoluble silicates"
+            ],
+            "with_metals": [
+                "not typical"
+            ]
+        }
+    },
+    {
+        "formula": "ZnO",
+        "name": "Zinc oxide",
+        "type": "amphoteric oxide",
+        "description": "An amphoteric oxide of zinc. It reacts both with acids and with strong alkalis.",
+        "safety": "Low hazard under normal conditions; dust may irritate eyes and lungs.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white powder",
+            "class": "amphoteric oxide",
+            "water_reactivity": "does not react with water under normal conditions"
+        },
+        "oxidation_states": {
+            "Zn": "+2",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "amphoteric oxide + acid -> salt + water",
+            "with_alkalis": "amphoteric oxide + alkali -> complex salt / zincate + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "ZnO + 2HCl -> ZnCl2 + H2O",
+                "ZnO + H2SO4 -> ZnSO4 + H2O"
+            ],
+            "with_alkalis": [
+                "ZnO + 2NaOH -> Na2ZnO2 + H2O",
+                "ZnO + 2KOH -> K2ZnO2 + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Al2O3",
+        "name": "Aluminium oxide",
+        "type": "amphoteric oxide",
+        "description": "An amphoteric oxide of aluminium. It reacts both with acids and with strong alkalis.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white solid / powder",
+            "class": "amphoteric oxide",
+            "water_reactivity": "does not react with water under normal conditions"
+        },
+        "oxidation_states": {
+            "Al": "+3",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "amphoteric oxide + acid -> salt + water",
+            "with_alkalis": "amphoteric oxide + alkali -> complex salt / aluminate + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Al2O3 + 6HCl -> 2AlCl3 + 3H2O",
+                "Al2O3 + 3H2SO4 -> Al2(SO4)3 + 3H2O"
+            ],
+            "with_alkalis": [
+                "Al2O3 + 2NaOH -> 2NaAlO2 + H2O",
+                "Al2O3 + 2KOH -> 2KAlO2 + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Zn(OH)2",
+        "name": "Zinc hydroxide",
+        "type": "amphoteric hydroxide",
+        "description": "An amphoteric hydroxide of zinc. It reacts both with acids and with strong alkalis.",
+        "safety": "Low hazard under normal conditions; avoid inhalation of dust.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white precipitate",
+            "solubility": "insoluble in water",
+            "class": "amphoteric hydroxide"
+        },
+        "oxidation_states": {
+            "Zn": "+2",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_acids": "amphoteric hydroxide + acid -> salt + water",
+            "with_alkalis": "amphoteric hydroxide + alkali -> complex salt / zincate",
+            "on_heating": "amphoteric hydroxide -> amphoteric oxide + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Zn(OH)2 + 2HCl -> ZnCl2 + 2H2O",
+                "Zn(OH)2 + H2SO4 -> ZnSO4 + 2H2O"
+            ],
+            "with_alkalis": [
+                "Zn(OH)2 + 2NaOH -> Na2ZnO2 + 2H2O",
+                "Zn(OH)2 + 2KOH -> K2ZnO2 + 2H2O"
+            ],
+            "on_heating": [
+                "Zn(OH)2 -> ZnO + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Al(OH)3",
+        "name": "Aluminium hydroxide",
+        "type": "amphoteric hydroxide",
+        "description": "An amphoteric hydroxide of aluminium. It reacts with both acids and strong alkalis.",
+        "safety": "Low hazard under normal conditions.",
+        "properties": {
+            "state": "solid",
+            "appearance": "white gelatinous precipitate",
+            "solubility": "insoluble in water",
+            "class": "amphoteric hydroxide"
+        },
+        "oxidation_states": {
+            "Al": "+3",
+            "O": "-2",
+            "H": "+1"
+        },
+        "reaction_patterns": {
+            "with_acids": "amphoteric hydroxide + acid -> salt + water",
+            "with_alkalis": "amphoteric hydroxide + alkali -> complex salt / aluminate",
+            "on_heating": "amphoteric hydroxide -> amphoteric oxide + water"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "Al(OH)3 + 3HCl -> AlCl3 + 3H2O",
+                "2Al(OH)3 + 3H2SO4 -> Al2(SO4)3 + 6H2O"
+            ],
+            "with_alkalis": [
+                "Al(OH)3 + NaOH -> Na[Al(OH)4]",
+                "Al(OH)3 + KOH -> K[Al(OH)4]"
+            ],
+            "on_heating": [
+                "2Al(OH)3 -> Al2O3 + 3H2O"
+            ]
+        }
+    },
+    {
+        "formula": "BeO",
+        "name": "Berryllium oxide",
+        "type": "oxide",
+        "description": "An amphoteric oxide of beryllium that reacts with acids and strong alkalis.",
+        "safety": "Toxic if inhaled as dust. Handle with care.",
+        "properties": {
+            "state": "solid",
+            "solubility": "insoluble in water",
+            "appearance": "white solid",
+            "substance_class": "amphoteric oxide",
+            "water_reactivity": "does not react with water under normal conditions"
+        },
+        "oxidation_states": {
+            "Be": "+2",
+            "O": "-2"
+        },
+        "reaction_patterns": {
+            "with_acids": "amphoteric oxide + acid -> salt + water",
+            "with_alkalis": "amphoteric oxide + alkali -> beryllates"
+        },
+        "example_reactions": {
+            "with_acids": [
+                "BeO + 2HCl -> BeCl2 + H2O",
+                "BeO + H2SO4 -> BeSO4 + H2O"
+            ],
+            "with_alkalis": [
+                "BeO + 2NaOH -> Na2BeO2 + H2O"
+            ]
+        }
+    },
+    {
+        "formula": "Rb2O",
+        "name": "Rubidium oxide",
+        "type": "basic oxide",
+        "description": "A basic oxide of rubidium. It reacts vigorously with water to form rubidium hydroxide.",
+        "safety": "Highly reactive. Reacts violently with water and is corrosive.",
+        "properties": {
+            "state": "solid",
+            "solubility": "reacts with water",
+            "appearance": "yellow solid",
+            "substance_class": "basic oxide"
+        },
+        "oxidation_states": {
+            "Rb": "+1",
+            "O": "-2"
+        }
+    },
+    {
+        "formula": "SrCl2",
+        "name": "Strontium chloride",
+        "type": "salt",
+        "description": "A soluble salt of strontium.",
+        "safety": "Harmful if swallowed in large amounts.",
+        "oxidation_states": {
+            "Sr": "+2",
+            "Cl": "-1"
+        }
+    }
+]

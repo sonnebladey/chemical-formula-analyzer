@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+
+# macOS system files
+.DS_Store
+# VS Code personal settings
+.vscode/
+
+# Generated application data
+history.json
+result.json
