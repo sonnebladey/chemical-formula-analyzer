@@ -224,3 +224,24 @@ How to Run
    reaction guidance
    learning support for chemistry students
    This version is the first step: a working formula analyzer with a small substance database and room for future expansion.
+
+## Version 2 Features
+
+- Rich substance database
+- Search by formula or name
+- Search by substance type
+- Oxidation states
+- Properties and reaction patterns
+- Main database validation
+- User substance submissions
+- Pending moderation system
+- Separate admin panel
+- Approve and reject submissions
+
+## Project Structure
+
+- `main.py` — user application
+- `admin.py` — administrator moderation panel
+- `data/substances.json` — approved substances
+- `data/pending_substances.json` — user submissions awaiting review
+- `utils/substances.py` — substance database logic
