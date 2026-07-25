@@ -208,6 +208,47 @@ def submit_pending_substance(pending_substances, substance):
     save_pending_substances(pending_substances)
     return True
 
+def submit_predicted_substance(formula, reaction, substances, pending_substances,):
+    formula = formula.strip()
+
+    existing_substance = find_substance(
+        formula, substances
+    )
+    if existing_substance is not None:
+        return "exists"
+
+    existing_pending = find_substance(
+        formula, 
+        pending_substances
+    )
+
+    if existing_pending is not None:
+        return "pending"
+
+    predicted_substance = {
+        "formula":formula, 
+        "name": "Unknown",
+        "type": "unclassified", 
+        "description": (
+            f"Automatically predicted from reaction: {reaction}"
+        ),
+        "safety":"Unknown",
+        "source":"reaction_prediction", 
+        "reaction":reaction,
+        "needs_review":True, 
+        
+        
+    }
+    submitted = submit_pending_substance(
+        pending_substances,
+        predicted_substance,
+        
+    )
+
+    if not submitted:
+        return "error"
+
+    return "submitted"
 
 def approve_pending_substance(formula, substances, pending_substances):
     pending_substance = find_substance(
@@ -243,7 +284,7 @@ def reject_pending_substance(formula, pending_substances):
         pending_substances
     )
 
-    if pending_substances is None:
+    if pending_substance is None:
         print("Pending substance is not found.")
         return False
 

@@ -9,4 +9,5 @@ ALLOWED_TYPES = [
     "insoluble base",
     "amphoteric hydroxide",
     "salt",
+    "oxide"
 ]
