@@ -20,3 +20,4 @@ venv/
 # Generated application data
 history.json
 result.json
+.idea/
